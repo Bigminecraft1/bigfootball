@@ -1,0 +1,9 @@
+{
+  "appId": "com.bigminecraft.bigfootball",
+  "appName": "BIGFOOTBALL",
+  "webDir": "www",
+  "backgroundColor": "#1a7a2e",
+  "android": {
+    "allowMixedContent": false
+  }
+}
