@@ -1,0 +1,8 @@
+node_modules/
+android/
+*.apk
+*.aab
+.gradle/
+local.properties
+*.zip
+.DS_Store
